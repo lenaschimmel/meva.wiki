@@ -88,7 +88,7 @@ Meva generiert nicht nur Code, es kopiert auch automatisiert Code von einem Modu
 
 ## Datenmodell
 
-Meva folgt vielen Empfehlungen des "Domain Driven Design (DDD)":http://de.wikipedia.org/wiki/Domain-Driven_Design (das ist ein sehr interssantes Konzept mit einem lesenswerten Wikipedia-Artikel, das ich schon seit Jahren als ganz grobe Richtlinie für meinen Code nehme, aber noch sie so konsequent angewendet habe wie bei Meva. Aber auch hier fehlt noch einiges, z.B. aggregates und repositories).
+Meva folgt vielen Empfehlungen des [Domain Driven Design (DDD)](http://de.wikipedia.org/wiki/Domain-Driven_Design) (das ist ein sehr interssantes Konzept mit einem lesenswerten Wikipedia-Artikel, das ich schon seit Jahren als ganz grobe Richtlinie für meinen Code nehme, aber noch sie so konsequent angewendet habe wie bei Meva. Aber auch hier fehlt noch einiges, z.B. aggregates und repositories).
 
 Am meisten zeigt sich das DDD in Meva an der Unterteilung zwischen Entitäten und Werten, englisch entities und values. Dies ist eine Unterscheidung, die manch eine Programmiersprache bereits auf Sprachebene enthält, was bei Java aber nicht der Fall ist. Diese Unterscheidung einzuführen ist dabei keine Erweiterung der Sprache, sondern streng genommen eine Einschränkung, da viele Varianten, die weder Wert noch Entität sind, ausgeschlossen werden. 
 
